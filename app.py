@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import math
 import tempfile
+import os
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -335,4 +336,7 @@ with gr.Blocks(title="AI Trading Simulator", css=CUSTOM_CSS, theme=gr.themes.Bas
     )
 
 if __name__ == "__main__":
-    demo.launch()
+    demo.launch(
+        server_name="0.0.0.0",
+        server_port=int(os.environ.get("PORT", 7860))
+    ) 
