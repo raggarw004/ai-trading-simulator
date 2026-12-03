@@ -12,15 +12,21 @@ pinned: false
 
 # AI Trading Simulator
 
-Educational research project that trains an LSTM Transformer ensemble on historical OHLCV data and evaluates BUY/HOLD/SELL signals with an out of sample backtest.
+This project combines an LSTM and a Transformer to generate buy, hold and sell signals from historical price and volume data. It then backtests those signals on data held out from training.
 
-This simulator does not execute trades and is not investment advice.
+It is built for learning and research. It does not place real trades or provide investment advice.
 
 ## CSV format
 
-Date, Open, High, Low, Close, Volume
+Upload a CSV with at least 350 rows and these columns
 
-## Run with Python 3.12
+```csv
+Date,Open,High,Low,Close,Volume
+```
+
+## Run locally
+
+Use Python 3.12 to set up and run the app
 
 ```bash
 python3.12 -m venv venv
